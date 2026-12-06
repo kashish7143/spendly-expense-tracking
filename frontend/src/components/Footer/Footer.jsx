@@ -7,7 +7,6 @@ function Footer() {
 
       <div className="footer-main">
 
-        {/* Brand Section */}
         <div className="footer-brand">
           <Link to="/" className="footer-logo">
             <span className="footer-symbol">₹</span>
@@ -26,7 +25,7 @@ function Footer() {
           </div>
         </div>
 
-        {/* Quick Links */}
+
         <div className="footer-links">
           <h3>Quick Links</h3>
           <Link to="/">Home</Link>
@@ -35,7 +34,7 @@ function Footer() {
           <a href="#how-it-works">How It Works</a>
         </div>
 
-        {/* Features */}
+    
         <div className="footer-links">
           <h3>Our Features</h3>
           <p>Expense Tracking</p>
@@ -44,7 +43,7 @@ function Footer() {
           <p>Expense Reports</p>
         </div>
 
-        {/* Contact */}
+
         <div className="footer-contact">
           <h3>Get in Touch</h3>
           <p>Have a question or suggestion?</p>
@@ -61,7 +60,6 @@ function Footer() {
 
       </div>
 
-      {/* Bottom Section */}
       <div className="footer-bottom">
         <p>© {new Date().getFullYear()} Spendly. All rights reserved.</p>
 
