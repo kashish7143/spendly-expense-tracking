@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import Header from '../Header/header.jsx';
+import Header from '../Header/Header.jsx';
 import Footer from '../Footer/Footer.jsx';
 import './Home.css';
 
