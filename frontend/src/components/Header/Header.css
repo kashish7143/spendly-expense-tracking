@@ -73,7 +73,7 @@
   cursor: pointer;
 }
 
-
+/* Mobile Screen */
 @media (max-width: 48rem) {
   .head {
     min-height: 4.5rem;
