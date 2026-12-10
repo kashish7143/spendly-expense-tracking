@@ -1,0 +1,33 @@
+.dashboard-content { display:grid; gap:24px; }
+.dashboard-welcome { display:flex; justify-content:space-between; align-items:end; gap:18px; }
+.dashboard-kicker { color:#2563eb; font-size:.7rem; font-weight:800; letter-spacing:.13em; }
+.dashboard-welcome h2 { margin:5px 0; color:#142b50; font-size:1.6rem; letter-spacing:-.04em; }
+.dashboard-welcome p,.section-heading p { color:#718096; font-size:.88rem; }
+.dashboard-add-link { padding:10px 14px; border-radius:9px; color:#fff; background:#2563eb; font-size:.85rem; font-weight:700; white-space:nowrap; }
+.summary-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.summary-card { padding:21px; border:1px solid #e7edf6; border-radius:15px; background:#fff; box-shadow:0 5px 18px rgba(23,59,115,.04); }
+.summary-card-icon { display:grid; place-items:center; width:38px; height:38px; margin-bottom:15px; border-radius:11px; color:#2563eb; background:#eff6ff; font-size:1.15rem; font-weight:800; }
+.summary-card p { margin-bottom:6px; color:#718096; font-size:.86rem; }
+.summary-card h2 { color:#142b50; font-size:1.65rem; letter-spacing:-.03em; }
+.income-card .summary-card-icon { color:#15803d; background:#dcfce7; }
+.expense-card .summary-card-icon { color:#dc2626; background:#fee2e2; }
+.recent-transactions { padding:22px; border:1px solid #e7edf6; border-radius:15px; background:#fff; }
+.section-heading { display:flex; justify-content:space-between; align-items:center; gap:15px; margin-bottom:18px; }
+.section-heading h2 { color:#142b50; font-size:1.1rem; }
+.section-heading a { color:#2563eb; font-size:.85rem; font-weight:700; }
+.dashboard-transaction-list { display:grid; }
+.transaction-row { display:flex; align-items:center; gap:13px; padding:14px 0; border-top:1px solid #eef2f7; }
+.transaction-category-icon { display:grid; place-items:center; width:40px; height:40px; flex-shrink:0; border-radius:12px; color:#2563eb; background:#eff6ff; font-size:1.15rem; }
+.transaction-main { display:grid; gap:3px; flex:1; min-width:0; }
+.transaction-main strong { overflow:hidden; color:#334155; text-overflow:ellipsis; white-space:nowrap; font-size:.9rem; }
+.transaction-main span { color:#94a3b8; font-size:.76rem; }
+.amount-income { color:#15803d; font-size:.9rem; white-space:nowrap; }
+.amount-expense { color:#dc2626; font-size:.9rem; white-space:nowrap; }
+.empty-dashboard { padding:28px 15px; text-align:center; }
+.empty-dashboard > span { display:grid; place-items:center; width:48px; height:48px; margin:0 auto 12px; border-radius:50%; color:#2563eb; background:#eff6ff; font-size:1.3rem; font-weight:800; }
+.empty-dashboard h3 { color:#142b50; }
+.empty-dashboard p,.no-data { margin:7px 0 14px; color:#718096; font-size:.88rem; }
+.empty-dashboard a { color:#2563eb; font-weight:700; font-size:.88rem; }
+.dashboard-error { padding:10px 13px; border-radius:8px; color:#b91c1c; background:#fef2f2; }
+@media(max-width:760px) { .summary-cards { grid-template-columns:1fr; } .dashboard-welcome { align-items:flex-start; flex-direction:column; } }
+@media(max-width:480px) { .transaction-row { align-items:flex-start; flex-wrap:wrap; } .transaction-row > strong { margin-left:53px; } }

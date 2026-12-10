@@ -1,0 +1,85 @@
+
+.about-page {
+    background: #f4f7ff;
+    min-height: 85vh;
+    padding-bottom: 40px;
+}
+
+.about-hero {
+    background: #1e40af;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about-hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    font-size: 18px;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 25px;
+}
+
+.about-intro {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.about-intro h2 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.about-intro p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.features-heading {
+    color: #172554;
+    margin: 30px 0 20px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.about-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.about-card h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 28px;
+    }
+}

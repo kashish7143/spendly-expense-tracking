@@ -1,0 +1,510 @@
+
+/* Main Page */
+
+.reports-page,
+.reports-page * {
+    box-sizing: border-box;
+}
+
+.reports-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    min-width: 0;
+    color: #183153;
+}
+
+.reports-page section {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Page Heading */
+
+.reports-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    width: 100%;
+}
+
+.reports-kicker {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.reports-heading h1 {
+    margin: 8px 0;
+    color: #142b50;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.reports-heading p {
+    margin: 0;
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.reports-month {
+    display: grid;
+    gap: 8px;
+    min-width: 190px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.reports-month input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    outline: none;
+    background: #ffffff;
+    color: #183153;
+    font: inherit;
+}
+
+.reports-month input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+/* Summary Cards */
+
+.report-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.report-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e5ebf4;
+    border-radius: 17px;
+    background: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.report-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(30, 64, 120, 0.07);
+}
+
+.report-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.report-icon {
+    display: grid;
+    place-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.income-icon {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.expense-icon {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+.balance-icon {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.report-card-label {
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.report-card p {
+    margin: 0 0 8px;
+    color: #718096;
+    font-size: 14px;
+}
+
+.report-card h2 {
+    margin: 0;
+    overflow-wrap: anywhere;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.report-income {
+    color: #15803d;
+}
+
+.report-expense {
+    color: #dc2626;
+}
+
+.report-balance {
+    color: #2563eb;
+}
+
+/* Common Section Design */
+
+.category-report,
+.monthly-insights,
+.report-footer {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid #e5ebf4;
+    border-radius: 18px;
+    background: #ffffff;
+}
+
+.reports-section-title {
+    margin-bottom: 25px;
+}
+
+.reports-section-title h2 {
+    margin: 0 0 8px;
+    color: #142b50;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.reports-section-title p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Donut Chart */
+
+.category-chart-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    min-height: 310px;
+}
+
+.donut-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    padding: 15px;
+}
+
+.donut-chart {
+    display: grid;
+    place-items: center;
+    width: 245px;
+    height: 245px;
+    max-width: 100%;
+    flex-shrink: 0;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(30, 64, 120, 0.08);
+}
+
+.donut-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 65%;
+    height: 65%;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(30, 64, 120, 0.06);
+}
+
+.donut-inner span {
+    margin-bottom: 9px;
+    color: #8491a5;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.donut-inner strong {
+    color: #142b50;
+    font-size: 23px;
+    font-weight: 800;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Chart Legend */
+
+.category-legend {
+    display: grid;
+    gap: 0;
+    min-width: 0;
+    width: 100%;
+}
+
+.legend-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 5px;
+    border-bottom: 1px solid #edf1f7;
+}
+
+.legend-item:last-child {
+    border-bottom: none;
+}
+
+.legend-category {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.legend-category strong {
+    color: #334155;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.legend-dot {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
+.legend-values {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.legend-values strong {
+    color: #142b50;
+    font-size: 15px;
+}
+
+.legend-values span {
+    min-width: 55px;
+    color: #8491a5;
+    font-size: 13px;
+    text-align: right;
+}
+
+/* Empty Chart */
+
+.report-empty {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 220px;
+    color: #718096;
+    text-align: center;
+}
+
+.empty-chart-icon {
+    margin-bottom: 12px;
+    font-size: 35px;
+}
+
+.report-empty h3 {
+    margin: 0 0 8px;
+    color: #183153;
+    font-size: 17px;
+}
+
+.report-empty p {
+    max-width: 350px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Monthly Insights */
+
+.insights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+.insight-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    min-height: 190px;
+    padding: 25px;
+    border: 1px solid #e5ebf4;
+    border-radius: 17px;
+    background: #f8fafc;
+    transition: transform 0.2s ease;
+}
+
+.insight-card:hover {
+    transform: translateY(-3px);
+}
+
+.insight-label {
+    margin-bottom: 20px;
+    color: #718096;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.insight-card h3 {
+    margin: 0 0 12px;
+    color: #183d70;
+    font-size: 23px;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.insight-card p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.savings-insight {
+    border-color: #c8def9;
+    background: #eff6ff;
+}
+
+.savings-insight h3 {
+    color: #2563eb;
+}
+
+.positive-status {
+    color: #15803d !important;
+}
+
+.negative-status {
+    color: #dc2626 !important;
+}
+
+/* Monthly Summary */
+
+.report-footer {
+    padding: 25px;
+}
+
+.report-footer .reports-section-title {
+    margin-bottom: 12px;
+}
+
+.report-footer > p {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Error Message */
+
+.reports-error {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    background: #fef2f2;
+    color: #b91c1c;
+    font-size: 14px;
+}
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .report-summary,
+    .insights-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .category-chart-layout {
+        gap: 15px;
+    }
+
+    .donut-chart {
+        width: 210px;
+        height: 210px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .reports-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .reports-heading h1 {
+        font-size: 25px;
+    }
+
+    .reports-month {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .report-summary,
+    .insights-grid,
+    .category-chart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .category-report,
+    .monthly-insights,
+    .report-footer {
+        padding: 18px;
+    }
+
+    .category-chart-layout {
+        gap: 15px;
+    }
+
+    .donut-chart {
+        width: 220px;
+        height: 220px;
+    }
+
+    .insight-card {
+        min-height: 155px;
+    }
+
+    .legend-item {
+        gap: 8px;
+    }
+
+    .legend-values {
+        gap: 10px;
+    }
+}

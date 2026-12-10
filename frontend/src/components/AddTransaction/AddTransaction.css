@@ -1,0 +1,18 @@
+.add-transaction { width:100%; display:flex; justify-content:center; padding:8px 0; }
+.transaction-form { width:100%; max-width:760px; padding:26px; border:1px solid #e6edf6; border-radius:15px; background:#fff; box-shadow:0 5px 18px rgba(23,59,115,.04); }
+.transaction-form-heading { display:flex; align-items:center; gap:13px; margin-bottom:22px; }
+.transaction-form-icon { display:grid; place-items:center; width:44px; height:44px; border-radius:12px; color:#2563eb; background:#eff6ff; font-size:1.5rem; font-weight:700; }
+.transaction-form h2 { color:#142b50; font-size:1.3rem; }
+.transaction-form p { color:#718096; font-size:.86rem; }
+.transaction-form form { display:grid; gap:10px; }
+.transaction-form label { display:block; margin:8px 0 6px; color:#334155; font-size:.83rem; font-weight:700; }
+.transaction-form input,.transaction-form select { width:100%; min-height:44px; padding:10px 12px; border:1px solid #dce5f1; border-radius:9px; color:#334155; background:#fff; font:inherit; }
+.transaction-form input:focus,.transaction-form select:focus { outline:none; border-color:#2563eb; box-shadow:0 0 0 3px rgba(37,99,235,.08); }
+.transaction-form-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.transaction-form-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:18px; }
+.transaction-form-actions button { min-height:43px; padding:0 18px; border:0; border-radius:9px; font-weight:700; }
+.transaction-form-actions button[type="submit"] { color:#fff; background:#2563eb; }
+.transaction-form-actions button[type="submit"]:disabled { opacity:.6; }
+.transaction-cancel { color:#475569; background:#eef2f7; }
+.transaction-error { margin-bottom:14px; padding:10px 12px; border-radius:8px; color:#b91c1c !important; background:#fef2f2; }
+@media(max-width:600px) { .transaction-form { padding:18px; } .transaction-form-grid { grid-template-columns:1fr; gap:0; } .transaction-form-actions { flex-direction:column-reverse; } .transaction-form-actions button { width:100%; } }

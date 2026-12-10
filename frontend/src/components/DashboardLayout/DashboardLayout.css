@@ -1,0 +1,42 @@
+.app-dashboard { display:flex; min-height:100vh; background:#f5f8fd; font-family:"Segoe UI",Arial,sans-serif; }
+.app-sidebar { width:250px; flex-shrink:0; display:flex; flex-direction:column; padding:28px 18px 20px; color:#fff; background:#142b50; }
+.app-logo { display:flex; align-items:center; gap:10px; margin:0 0 42px 8px; color:#fff; font-size:1.55rem; font-weight:800; letter-spacing:-.04em; }
+.app-logo span { display:grid; place-items:center; width:36px; height:36px; border-radius:11px; color:#173b73; background:#fff; }
+.app-menu-heading { margin:0 0 12px 12px; color:#91a7c8; font-size:.7rem; font-weight:800; letter-spacing:.13em; }
+.app-nav { display:grid; gap:7px; }
+.app-nav a { display:flex; align-items:center; gap:13px; padding:12px 14px; border-radius:10px; color:#d5e1f3; font-size:.94rem; transition:background .2s,color .2s; }
+.app-nav a:hover,.app-nav a.active { color:#fff; background:#254875; }
+.app-nav a.active { box-shadow:inset 3px 0 #80b5ff; }
+.app-account { display:flex; align-items:center; gap:10px; margin-top:auto; padding:18px 4px 0; border-top:1px solid #345071; }
+.account-avatar { display:grid; place-items:center; width:38px; height:38px; flex-shrink:0; border-radius:50%; color:#173b73; background:#dbeafe; font-weight:800; }
+.account-details { min-width:0; display:grid; gap:2px; flex:1; }
+.account-details strong { overflow:hidden; color:#fff; font-size:.82rem; text-overflow:ellipsis; white-space:nowrap; }
+.account-details span { overflow:hidden; color:#a9bbd5; font-size:.68rem; text-overflow:ellipsis; white-space:nowrap; }
+.logout-button { width:32px; height:32px; border:0; border-radius:8px; color:#dbeafe; background:#254875; font-size:1.15rem; }
+.app-main { flex:1; min-width:0; }
+.app-topbar { display:flex; justify-content:space-between; align-items:center; gap:18px; padding:23px 34px; border-bottom:1px solid #e8eef7; background:#fff; }
+.app-topbar h1 { margin:0 0 4px; color:#142b50; font-size:1.45rem; letter-spacing:-.03em; }
+.app-topbar p { margin:0; color:#718096; font-size:.9rem; }
+.topbar-actions { display:flex; align-items:center; gap:22px; }
+.topbar-greeting { display:grid; gap:1px; color:#334155; font-size:.9rem; }
+.topbar-greeting small { color:#94a3b8; font-size:.72rem; }
+.topbar-button { display:inline-flex; align-items:center; justify-content:center; padding:11px 16px; border-radius:9px; color:#fff; background:#2563eb; font-size:.88rem; font-weight:700; white-space:nowrap; }
+.topbar-button:hover { background:#1d4ed8; }
+.app-page-content { padding:28px 34px; }
+@media(max-width:850px) {
+ .app-dashboard { flex-direction:column; }
+ .app-sidebar { width:100%; padding:15px; }
+ .app-logo { margin:0 0 15px; }
+ .app-menu-heading { display:none; }
+ .app-nav { display:flex; flex-wrap:wrap; gap:5px; }
+ .app-nav a { padding:9px 11px; font-size:.82rem; }
+ .app-account { margin-top:14px; padding-top:12px; }
+ .app-topbar { padding:18px; align-items:flex-start; flex-wrap:wrap; }
+ .topbar-actions { width:100%; justify-content:space-between; }
+ .app-page-content { padding:18px; }
+}
+@media(max-width:520px) {
+ .app-nav a { flex:1 1 42%; }
+ .topbar-greeting { display:none; }
+ .topbar-actions { justify-content:flex-end; }
+}
